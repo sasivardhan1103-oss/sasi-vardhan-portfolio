@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata -->
+  <title>Sasi Vardhan | Aspiring AI Engineer &amp; Full-Stack Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Bommishetty Sasi Vardhan — aspiring AI engineer, full-stack developer, and B.Tech Artificial Intelligence student at Siddharth Institution of Engineering and Technology (2023–2027)."
+  />
+  <meta
+    name="keywords"
+    content="Sasi Vardhan, Bommishetty Sasi Vardhan, AI Engineer, Full-Stack Developer, Artificial Intelligence, Generative AI, Agentic AI, Python, Django, Portfolio, Madanapalle"
+  />
+  <meta name="author" content="Bommishetty Sasi Vardhan" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#03050c" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sasi Vardhan — Building Intelligent Experiences Through AI &amp; Code" />
+  <meta
+    property="og:description"
+    content="Aspiring AI engineer and full-stack developer passionate about creating intelligent applications, innovative solutions, and futuristic digital experiences."
+  />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sasi Vardhan | AI &amp; Full-Stack Developer Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Explore AI projects, skills, education, and certifications of Bommishetty Sasi Vardhan."
+  />
+  <meta name="twitter:image" content="assets/images/profile.jpg" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2306f7e2'/%3E%3Cstop offset='50%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2303050c'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='url(%23g)'%3ESV%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Bommishetty Sasi Vardhan",
+      "alternateName": "Sasi Vardhan",
+      "jobTitle": "Aspiring AI Engineer & Full-Stack Developer",
+      "email": "mailto:sasivardhan1103@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Madanapalle",
+        "addressRegion": "Andhra Pradesh",
+        "addressCountry": "India"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Siddharth Institution of Engineering and Technology"
+      },
+      "sameAs": [
+        "https://github.com/sasivardhan1103-oss",
+        "https://www.linkedin.com/in/sasivardhan1103"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Custom Glowing Cursor (desktop fine pointers only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Interactive Ambient Background Layers -->
+  <div class="bg-layers" aria-hidden="true">
+    <div class="bg-mesh bg-mesh--1"></div>
+    <div class="bg-mesh bg-mesh--2"></div>
+    <div class="bg-mesh bg-mesh--3"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-mouse-glow" id="mouseGlow"></div>
+    <canvas id="bgParticlesCanvas" class="bg-particles"></canvas>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand" aria-label="Sasi Vardhan Home">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__mark-core">SV</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Sasi Vardhan</span>
+          <span class="brand__tag">AI // FULL-STACK</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="nav__link" data-section="education">Education</a></li>
+          <li><a href="#certificates" class="nav__link" data-section="certificates">Certificates</a></li>
+          <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#resume" class="btn btn--nav" data-magnetic>
+          <span>Resume</span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="mobileBackdrop"></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer__header">
+        <span class="brand__name">Sasi Vardhan</span>
+        <button class="icon-btn" id="drawerClose" type="button" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__list">
+        <li><a href="#home" class="mobile-drawer__link" data-section="home"><span>01</span> Home</a></li>
+        <li><a href="#about" class="mobile-drawer__link" data-section="about"><span>02</span> About</a></li>
+        <li><a href="#skills" class="mobile-drawer__link" data-section="skills"><span>03</span> Skills</a></li>
+        <li><a href="#projects" class="mobile-drawer__link" data-section="projects"><span>04</span> Projects</a></li>
+        <li><a href="#education" class="mobile-drawer__link" data-section="education"><span>05</span> Education</a></li>
+        <li><a href="#certificates" class="mobile-drawer__link" data-section="certificates"><span>06</span> Certificates</a></li>
+        <li><a href="#resume" class="mobile-drawer__link" data-section="resume"><span>07</span> Resume</a></li>
+        <li><a href="#contact" class="mobile-drawer__link" data-section="contact"><span>08</span> Contact</a></li>
+      </ul>
+      <div class="mobile-drawer__footer">
+        <a href="mailto:sasivardhan1103@gmail.com" class="mobile-drawer__email">sasivardhan1103@gmail.com</a>
+        <div class="mobile-drawer__socials">
+          <a href="https://github.com/sasivardhan1103-oss" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a>
+          <a href="https://www.linkedin.com/in/sasivardhan1103" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="main-content">
+    <!-- -------------------------------------------------------
+         HERO SECTION
+         ------------------------------------------------------- -->
+    <section id="home" class="hero">
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <div class="status-pill reveal" style="--delay: 0.05s">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span class="status-pill__text">B.Tech AI &bull; Class of 2027 &bull; Open to Internships</span>
+          </div>
+
+          <p class="hero__eyebrow reveal" style="--delay: 0.12s">
+            BOMMISHETTY <span class="text-gradient">SASI VARDHAN</span>
+          </p>
+
+          <h1 class="hero__title reveal" style="--delay: 0.2s">
+            Building Intelligent Experiences Through
+            <span class="hero__title-accent">AI &amp; Code.</span>
+          </h1>
+
+          <p class="hero__role reveal" style="--delay: 0.28s">
+            <span>Aspiring AI Engineer</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>Full-Stack Developer</span>
+            <span class="sep" aria-hidden="true">|</span>
+            <span>B.Tech Artificial Intelligence Student</span>
+          </p>
+
+          <p class="hero__subtitle reveal" style="--delay: 0.34s">
+            I'm Sasi Vardhan, an aspiring AI engineer and full-stack developer passionate about creating
+            intelligent applications, innovative solutions, and futuristic digital experiences.
+          </p>
+
+          <div class="hero__cta reveal" style="--delay: 0.42s">
+            <a href="#projects" class="btn btn--primary" data-magnetic>
+              <span>Explore My Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="assets/resume/Sasi_Vardhan_Resume.pdf" download="Sasi_Vardhan_Resume.pdf" class="btn btn--glass" data-magnetic>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download My Resume</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost" data-magnetic>
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal" style="--delay: 0.5s">
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Institution</span>
+              <span class="hero__meta-value">SIET, 2023–2027</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Base</span>
+              <span class="hero__meta-value">Madanapalle, AP, India</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">Focus</span>
+              <span class="hero__meta-value">GenAI &bull; Agentic AI &bull; Web</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Neural Sphere Stage -->
+        <div class="hero__visual reveal" style="--delay: 0.25s" aria-hidden="true">
+          <div class="orb-stage" id="orbStage">
+            <canvas id="heroCanvas" class="orb-stage__canvas"></canvas>
+
+            <!-- CSS 3D fallback ring halo visible alongside or without WebGL -->
+            <div class="orb-stage__halo orb-stage__halo--outer"></div>
+            <div class="orb-stage__halo orb-stage__halo--inner"></div>
+
+            <!-- Floating Glass Telemetry Cards -->
+            <div class="hud-chip hud-chip--top">
+              <span class="hud-chip__dot hud-chip__dot--cyan"></span>
+              <span class="hud-chip__label">NEURAL CORE</span>
+              <span class="hud-chip__value">INTERACTIVE</span>
+            </div>
+
+            <div class="hud-chip hud-chip--right">
+              <span class="hud-chip__label">DOMAINS</span>
+              <span class="hud-chip__value">AI &bull; GenAI &bull; Web</span>
+            </div>
+
+            <div class="hud-chip hud-chip--bottom">
+              <span class="hud-chip__dot hud-chip__dot--purple"></span>
+              <span class="hud-chip__label">GRADUATION</span>
+              <span class="hud-chip__value">B.Tech AI &rsquo;27</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-indicator__mouse">
+          <span class="scroll-indicator__wheel"></span>
+        </span>
+        <span class="scroll-indicator__label">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- -------------------------------------------------------
+         ABOUT ME SECTION
+         ------------------------------------------------------- -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">01</span> // IDENTITY</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-desc">
+            Bridging artificial intelligence concepts with thoughtful full-stack engineering to craft
+            useful, human-centered digital products.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Holographic Profile Frame -->
+          <div class="about-visual reveal">
+            <div class="profile-card" data-tilt data-tilt-max="8">
+              <div class="profile-card__frame">
+                <img
+                  src="assets/images/profile.jpg"
+                  alt="Portrait of Bommishetty Sasi Vardhan"
+                  class="profile-card__img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="profile-card__scan" aria-hidden="true"></div>
+                <div class="profile-card__corner profile-card__corner--tl" aria-hidden="true"></div>
+                <div class="profile-card__corner profile-card__corner--tr" aria-hidden="true"></div>
+                <div class="profile-card__corner profile-card__corner--bl" aria-hidden="true"></div>
+                <div class="profile-card__corner profile-card__corner--br" aria-hidden="true"></div>
+              </div>
+              <div class="profile-card__caption">
+                <div>
+                  <h3 class="profile-card__name">Bommishetty Sasi Vardhan</h3>
+                  <p class="profile-card__sub">B.Tech Artificial Intelligence &bull; 2023–2027</p>
+                </div>
+                <span class="profile-card__badge">AI + DEV</span>
+              </div>
+            </div>
+
+            <div class="quick-facts glass-card">
+              <div class="quick-facts__row">
+                <span class="quick-facts__label">Location</span>
+                <span class="quick-facts__value">Madanapalle, Andhra Pradesh, India</span>
+              </div>
+              <div class="quick-facts__row">
+                <span class="quick-facts__label">College</span>
+                <span class="quick-facts__value">Siddharth Institution of Engineering &amp; Technology</span>
+              </div>
+              <div class="quick-facts__row">
+                <span class="quick-facts__label">Degree</span>
+                <span class="quick-facts__value">B.Tech Artificial Intelligence</span>
+              </div>
+              <div class="quick-facts__row">
+                <span class="quick-facts__label">Graduation</span>
+                <span class="quick-facts__value">2027</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Narrative Panels + Journey Timeline -->
+          <div class="about-content reveal" style="--delay: 0.12s">
+            <div class="about-tabs" role="tablist" aria-label="About Sasi Vardhan sections">
+              <button class="about-tab is-active" role="tab" aria-selected="true" aria-controls="panel-profile" id="tab-profile" type="button">
+                Profile
+              </button>
+              <button class="about-tab" role="tab" aria-selected="false" aria-controls="panel-academic" id="tab-academic" type="button">
+                Academic
+              </button>
+              <button class="about-tab" role="tab" aria-selected="false" aria-controls="panel-journey" id="tab-journey" type="button">
+                Learning Path
+              </button>
+              <button class="about-tab" role="tab" aria-selected="false" aria-controls="panel-vision" id="tab-vision" type="button">
+                Vision
+              </button>
+            </div>
+
+            <div class="about-panels glass-card">
+              <div class="about-panel is-active" role="tabpanel" id="panel-profile" aria-labelledby="tab-profile">
+                <p class="about-panel__lead">
+                  Hello, I'm <strong class="text-bright">Sasi Vardhan</strong> — a curious builder exploring the
+                  intersection of <span class="text-cyan">Artificial Intelligence</span> and modern web engineering.
+                </p>
+                <p>
+                  As a B.Tech Artificial Intelligence student, I enjoy transforming ideas into working
+                  software — whether that means building document-aware research assistants in Python,
+                  extracting structured insights from financial PDFs, or designing responsive web
+                  interfaces that feel crisp and futuristic.
+                </p>
+                <p>
+                  I value clean code, continuous learning, and building projects that solve practical
+                  problems while pushing my understanding of Generative AI, Agentic AI workflows, and
+                  full-stack fundamentals.
+                </p>
+              </div>
+
+              <div class="about-panel" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic" hidden>
+                <p class="about-panel__lead">
+                  Pursuing <strong class="text-bright">B.Tech Artificial Intelligence (2023–2027)</strong> at
+                  Siddharth Institution of Engineering and Technology.
+                </p>
+                <p>
+                  My academic foundation spans programming fundamentals, artificial intelligence concepts,
+                  machine learning and deep learning fundamentals, databases with SQL, and structured
+                  analytical thinking using tools like Excel and Power BI.
+                </p>
+                <p>
+                  Alongside coursework, I reinforce theory through NPTEL courses, hands-on Python
+                  certifications, web development and cloud integration learning, and practical personal projects.
+                </p>
+              </div>
+
+              <div class="about-panel" role="tabpanel" id="panel-journey" aria-labelledby="tab-journey" hidden>
+                <p class="about-panel__lead">
+                  A project-first approach to growing from fundamentals to intelligent systems.
+                </p>
+                <p>
+                  I started by strengthening my core skills in Python, JavaScript, HTML, CSS, and SQL,
+                  then moved into backend fundamentals with Django and REST API concepts so I could connect
+                  interfaces to real application logic.
+                </p>
+                <p>
+                  Today, my curiosity focuses on Generative AI, Agentic AI concepts, and AI-assisted
+                  developer workflows — combining AI tools thoughtfully to prototype, iterate, and ship
+                  better software faster.
+                </p>
+              </div>
+
+              <div class="about-panel" role="tabpanel" id="panel-vision" aria-labelledby="tab-vision" hidden>
+                <p class="about-panel__lead">
+                  Goal: build <strong class="text-bright">innovative, trustworthy technology solutions</strong> that create real value.
+                </p>
+                <p>
+                  I am actively preparing for AI engineering and full-stack developer internships where I
+                  can contribute to collaborative teams, learn production engineering practices, and deepen
+                  my hands-on experience with real-world systems.
+                </p>
+                <p>
+                  Long-term, I aim to design intelligent applications that make complex information
+                  accessible, amplify human creativity, and deliver seamless digital experiences.
+                </p>
+              </div>
+            </div>
+
+            <!-- Compact Horizontal/Vertical Journey Track -->
+            <div class="journey-track">
+              <div class="journey-node">
+                <span class="journey-node__year">2023</span>
+                <span class="journey-node__dot" aria-hidden="true"></span>
+                <div class="journey-node__body">
+                  <h4>Started B.Tech AI</h4>
+                  <p>Joined Siddharth Institution of Engineering &amp; Technology.</p>
+                </div>
+              </div>
+              <div class="journey-node">
+                <span class="journey-node__year">Core</span>
+                <span class="journey-node__dot" aria-hidden="true"></span>
+                <div class="journey-node__body">
+                  <h4>Programming &amp; Web</h4>
+                  <p>Built foundations in Python, JS, HTML/CSS, Django, and SQL.</p>
+                </div>
+              </div>
+              <div class="journey-node">
+                <span class="journey-node__year">AI Lab</span>
+                <span class="journey-node__dot" aria-hidden="true"></span>
+                <div class="journey-node__body">
+                  <h4>GenAI &amp; Projects</h4>
+                  <p>Exploring Generative AI, Agentic AI, and document intelligence apps.</p>
+                </div>
+              </div>
+              <div class="journey-node">
+                <span class="journey-node__year">2027</span>
+                <span class="journey-node__dot" aria-hidden="true"></span>
+                <div class="journey-node__body">
+                  <h4>Next Horizon</h4>
+                  <p>Graduating &amp; building impactful AI &amp; full-stack solutions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SKILLS DASHBOARD SECTION
+         ------------------------------------------------------- -->
+    <section id="skills" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">02</span> // CAPABILITIES</span>
+          <h2 class="section-title">Technical <span class="text-gradient">Skills Matrix</span></h2>
+          <p class="section-desc">
+            Technologies, AI domains, and developer tools I work with and actively explore —
+            presented honestly without artificial percentages.
+          </p>
+        </div>
+
+        <div class="skills-dashboard">
+          <!-- Left: Animated Orbital Constellation -->
+          <div class="orbit-card glass-card reveal">
+            <div class="orbit-card__header">
+              <span class="mono-label">ORBITAL // STACK</span>
+              <span class="mono-pill" id="orbitActiveLabel">Hover or tap a node</span>
+            </div>
+
+            <div class="orbit-viz" aria-label="Orbiting technology icons around an AI core">
+              <div class="orbit-core">
+                <span class="orbit-core__pulse" aria-hidden="true"></span>
+                <span class="orbit-core__label">AI</span>
+                <span class="orbit-core__sub">CORE</span>
+              </div>
+
+              <!-- Ring 1 (Inner) -->
+              <div class="orbit-ring orbit-ring--1">
+                <button type="button" class="orbit-node" style="--angle: 0deg" data-node="Python — Primary language for AI &amp; scripting" aria-label="Python">Py</button>
+                <button type="button" class="orbit-node" style="--angle: 120deg" data-node="JavaScript — Interactive web applications" aria-label="JavaScript">JS</button>
+                <button type="button" class="orbit-node" style="--angle: 240deg" data-node="SQL — Relational data &amp; querying" aria-label="SQL">SQL</button>
+              </div>
+
+              <!-- Ring 2 (Middle) -->
+              <div class="orbit-ring orbit-ring--2">
+                <button type="button" class="orbit-node orbit-node--purple" style="--angle: 35deg" data-node="Generative AI — Modern LLM &amp; content generation concepts" aria-label="Generative AI">GenAI</button>
+                <button type="button" class="orbit-node orbit-node--cyan" style="--angle: 125deg" data-node="Django — Backend web framework" aria-label="Django">Dj</button>
+                <button type="button" class="orbit-node orbit-node--purple" style="--angle: 215deg" data-node="Agentic AI — Autonomous multi-step AI workflows" aria-label="Agentic AI">Agent</button>
+                <button type="button" class="orbit-node orbit-node--blue" style="--angle: 305deg" data-node="HTML &amp; CSS — Semantic markup &amp; modern UI" aria-label="HTML and CSS">UI</button>
+              </div>
+
+              <!-- Ring 3 (Outer) -->
+              <div class="orbit-ring orbit-ring--3">
+                <button type="button" class="orbit-node orbit-node--sm" style="--angle: 15deg" data-node="Git &amp; GitHub — Version control &amp; collaboration" aria-label="Git and GitHub">Git</button>
+                <button type="button" class="orbit-node orbit-node--sm" style="--angle: 105deg" data-node="REST API Fundamentals — API communication patterns" aria-label="REST API">API</button>
+                <button type="button" class="orbit-node orbit-node--sm" style="--angle: 195deg" data-node="Power BI — Data visualization &amp; dashboards" aria-label="Power BI">PBI</button>
+                <button type="button" class="orbit-node orbit-node--sm" style="--angle: 285deg" data-node="VS Code — Daily coding environment" aria-label="VS Code">VS</button>
+              </div>
+            </div>
+
+            <p class="orbit-card__hint">
+              A connected ecosystem spanning AI intelligence, full-stack fundamentals, and data tools.
+            </p>
+          </div>
+
+          <!-- Right: Filterable Progress-Free Skill Matrix -->
+          <div class="skills-explorer reveal" style="--delay: 0.1s">
+            <div class="filter-bar" role="tablist" aria-label="Filter skill categories">
+              <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-skill-filter="all">All</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="programming">Programming</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="ai">Artificial Intelligence</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="web">Web Development</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-skill-filter="data">Data &amp; Tools</button>
+            </div>
+
+            <div class="skill-groups" id="skillGroups">
+              <!-- Programming -->
+              <article class="skill-group glass-card" data-category="programming">
+                <div class="skill-group__head">
+                  <span class="skill-group__icon skill-group__icon--cyan" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="m8 9-4 3 4 3m8-6 4 3-4 3m-3-8-2 10" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="skill-group__title">Programming</h3>
+                    <span class="skill-group__count">4 Core Languages</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip">Python</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">HTML</span>
+                  <span class="skill-chip">CSS</span>
+                </div>
+              </article>
+
+              <!-- Artificial Intelligence -->
+              <article class="skill-group glass-card" data-category="ai">
+                <div class="skill-group__head">
+                  <span class="skill-group__icon skill-group__icon--purple" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="3" />
+                      <path d="M12 2v4m0 12v4M2 12h4m12 0h4m-2.9-7.1-2.8 2.8M7.7 16.3l-2.8 2.8m0-14.2 2.8 2.8m8.6 8.6 2.8 2.8" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="skill-group__title">Artificial Intelligence</h3>
+                    <span class="skill-group__count">7 Focus Areas</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip skill-chip--purple">Artificial Intelligence</span>
+                  <span class="skill-chip skill-chip--purple">Generative AI</span>
+                  <span class="skill-chip skill-chip--purple">Agentic AI</span>
+                  <span class="skill-chip skill-chip--purple">AI Models</span>
+                  <span class="skill-chip skill-chip--purple">Machine Learning Fundamentals</span>
+                  <span class="skill-chip skill-chip--purple">Deep Learning Fundamentals</span>
+                  <span class="skill-chip skill-chip--purple">AI Tools</span>
+                </div>
+              </article>
+
+              <!-- Web Development -->
+              <article class="skill-group glass-card" data-category="web">
+                <div class="skill-group__head">
+                  <span class="skill-group__icon skill-group__icon--blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="4" width="18" height="16" rx="2" />
+                      <path d="M3 9h18M9 20V9" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="skill-group__title">Web Development</h3>
+                    <span class="skill-group__count">4 Web Domains</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip skill-chip--blue">Frontend Development</span>
+                  <span class="skill-chip skill-chip--blue">Backend Development Fundamentals</span>
+                  <span class="skill-chip skill-chip--blue">Django</span>
+                  <span class="skill-chip skill-chip--blue">REST API Fundamentals</span>
+                </div>
+              </article>
+
+              <!-- Data and Tools -->
+              <article class="skill-group glass-card" data-category="data">
+                <div class="skill-group__head">
+                  <span class="skill-group__icon skill-group__icon--teal" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <ellipse cx="12" cy="5" rx="8" ry="3" />
+                      <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="skill-group__title">Data and Tools</h3>
+                    <span class="skill-group__count">6 Essential Tools</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip skill-chip--teal">SQL</span>
+                  <span class="skill-chip skill-chip--teal">Excel</span>
+                  <span class="skill-chip skill-chip--teal">Power BI</span>
+                  <span class="skill-chip skill-chip--teal">Git</span>
+                  <span class="skill-chip skill-chip--teal">GitHub</span>
+                  <span class="skill-chip skill-chip--teal">VS Code</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         PROJECTS SHOWCASE SECTION
+         ------------------------------------------------------- -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">03</span> // ARCHIVE</span>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <p class="section-desc">
+            Selected builds exploring AI document intelligence, financial insight generation, and
+            creative frontend engineering. Repository &amp; demo links are ready to be updated with live URLs.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Featured Wide -->
+          <article class="project-card project-card--featured glass-card reveal" data-tilt data-tilt-max="6">
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-research.jpg"
+                alt="Abstract 3D visualization representing AI Research Assistant"
+                class="project-card__img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__index">01 // AI APPLICATION</span>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">AI Research Assistant</h3>
+                <span class="project-status">Python &bull; AI</span>
+              </div>
+              <p class="project-card__desc">
+                Python-based AI research application designed to assist with research documents and
+                streamline information retrieval for faster reading and understanding.
+              </p>
+
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">Generative AI</span>
+                <span class="tag">Document Retrieval</span>
+                <span class="tag">AI Models</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--sm btn--primary" data-project-open="research">
+                  View Details
+                </button>
+                <button type="button" class="btn btn--sm btn--glass" data-project-link="research" data-link-type="github">
+                  GitHub
+                </button>
+                <button type="button" class="btn btn--sm btn--ghost" data-project-link="research" data-link-type="demo">
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" style="--delay: 0.1s" data-tilt data-tilt-max="7">
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-financial.jpg"
+                alt="Abstract 3D visualization representing AI Financial Report Analyzer and Insight Generator"
+                class="project-card__img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__index">02 // INSIGHT ENGINE</span>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">AI Financial Report Analyzer &amp; Insight Generator</h3>
+                <span class="project-status">PDF &bull; Analytics</span>
+              </div>
+              <p class="project-card__desc">
+                Financial PDF upload and report analysis application that extracts relevant
+                information from complex documents and generates clear, structured insights.
+              </p>
+
+              <div class="project-card__tags">
+                <span class="tag">Python</span>
+                <span class="tag">PDF Analysis</span>
+                <span class="tag">AI Tools</span>
+                <span class="tag">Data Extraction</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--sm btn--primary" data-project-open="financial">
+                  View Details
+                </button>
+                <button type="button" class="btn btn--sm btn--glass" data-project-link="financial" data-link-type="github">
+                  GitHub
+                </button>
+                <button type="button" class="btn btn--sm btn--ghost" data-project-link="financial" data-link-type="demo">
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" style="--delay: 0.18s" data-tilt data-tilt-max="7">
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-portfolio.jpg"
+                alt="Abstract 3D visualization representing Personal Developer Portfolio"
+                class="project-card__img"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__index">03 // WEB EXPERIENCE</span>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">Personal Developer Portfolio</h3>
+                <span class="project-status">Live UI &bull; 3D</span>
+              </div>
+              <p class="project-card__desc">
+                Responsive futuristic portfolio website crafted with glassmorphic UI, interactive 3D
+                Three.js visuals, orbital skill displays, and accessible motion design.
+              </p>
+
+              <div class="project-card__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Three.js</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--sm btn--primary" data-project-open="portfolio">
+                  View Details
+                </button>
+                <button type="button" class="btn btn--sm btn--glass" data-project-link="portfolio" data-link-type="github">
+                  GitHub
+                </button>
+                <button type="button" class="btn btn--sm btn--ghost" data-project-link="portfolio" data-link-type="demo">
+                  Live Demo
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal">
+          <span class="dot-amber" aria-hidden="true"></span>
+          Project GitHub repository and live demo URLs are intentionally kept as editable placeholders
+          in <code>script.js</code> until you publish each repository.
+        </p>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         EDUCATION & INTERNSHIP SECTION
+         ------------------------------------------------------- -->
+    <section id="education" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">04</span> // CREDENTIALS</span>
+          <h2 class="section-title">Education &amp; <span class="text-gradient">Experience</span></h2>
+          <p class="section-desc">
+            Academic timeline and internship experience, keeping editable placeholders strictly labeled
+            until verified details are added.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Education Entry -->
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker" aria-hidden="true">
+              <span class="timeline-item__node"></span>
+            </div>
+            <div class="timeline-item__content glass-card">
+              <div class="timeline-item__top">
+                <span class="badge badge--cyan">Education</span>
+                <span class="timeline-item__date">2023 – 2027</span>
+              </div>
+              <h3 class="timeline-item__title">B.Tech Artificial Intelligence</h3>
+              <p class="timeline-item__org">Siddharth Institution of Engineering and Technology</p>
+              <p class="timeline-item__desc">
+                Undergraduate degree focused on artificial intelligence, programming foundations, machine
+                learning and deep learning fundamentals, database management, and software development.
+              </p>
+              <div class="timeline-item__meta">
+                <span>Location: Andhra Pradesh, India</span>
+                <span>Expected Graduation: 2027</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Internship Entry -->
+          <article class="timeline-item reveal" style="--delay: 0.12s">
+            <div class="timeline-item__marker" aria-hidden="true">
+              <span class="timeline-item__node timeline-item__node--purple"></span>
+            </div>
+            <div class="timeline-item__content glass-card">
+              <div class="timeline-item__top">
+                <span class="badge badge--purple">Internship</span>
+                <span class="timeline-item__date timeline-item__date--placeholder">[Add Dates — e.g. Month Year – Month Year]</span>
+              </div>
+              <h3 class="timeline-item__title">Lnlighnx Global Pvt. Ltd.</h3>
+              <p class="timeline-item__org">[Editable Placeholder: Add Your Internship Role / Track]</p>
+              <ul class="placeholder-list">
+                <li>[Editable Placeholder] Add key responsibility or project delivered during your internship.</li>
+                <li>[Editable Placeholder] Add tools, frameworks, or AI technologies you worked with.</li>
+                <li>[Editable Placeholder] Add measurable outcomes or key learnings gained.</li>
+              </ul>
+              <div class="timeline-item__actions">
+                <button type="button" class="btn btn--sm btn--glass" data-cert-open="internship">
+                  Preview Internship Certificate Slot
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         CERTIFICATES GALLERY SECTION
+         ------------------------------------------------------- -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">05</span> // VERIFICATION</span>
+          <h2 class="section-title">Certificates <span class="text-gradient">Gallery</span></h2>
+          <p class="section-desc">
+            Select any card to inspect the certificate preview. Replace placeholder slots by dropping
+            your image or PDF files into <code>assets/certificates/</code> and linking them in <code>script.js</code>.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass-card reveal" tabindex="0" role="button" data-cert-open="nptel-genai" aria-label="View certificate: NPTEL Fundamentals of Generative AI">
+            <div class="cert-card__preview cert-card__preview--cyan">
+              <span class="cert-card__chip">NPTEL</span>
+              <div class="cert-card__glyph" aria-hidden="true">AI</div>
+              <span class="cert-card__slot">Certificate Slot</span>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">NPTEL Fundamentals of Generative AI</h3>
+              <p class="cert-card__issuer">Issuer: NPTEL &bull; <span class="text-muted">[Add Date]</span></p>
+              <span class="cert-card__cta">Open Preview &rarr;</span>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" style="--delay: 0.08s" tabindex="0" role="button" data-cert-open="python-cert" aria-label="View certificate: Python Certification">
+            <div class="cert-card__preview cert-card__preview--blue">
+              <span class="cert-card__chip">CERT</span>
+              <div class="cert-card__glyph" aria-hidden="true">Py</div>
+              <span class="cert-card__slot">Certificate Slot</span>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Python Certification</h3>
+              <p class="cert-card__issuer">Issuer: <span class="text-muted">[Add Issuer &amp; Date]</span></p>
+              <span class="cert-card__cta">Open Preview &rarr;</span>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" style="--delay: 0.16s" tabindex="0" role="button" data-cert-open="nptel-iot" aria-label="View certificate: NPTEL Internet of Things 4.0">
+            <div class="cert-card__preview cert-card__preview--purple">
+              <span class="cert-card__chip">NPTEL</span>
+              <div class="cert-card__glyph" aria-hidden="true">IoT</div>
+              <span class="cert-card__slot">Certificate Slot</span>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">NPTEL Internet of Things 4.0</h3>
+              <p class="cert-card__issuer">Issuer: NPTEL &bull; <span class="text-muted">[Add Date]</span></p>
+              <span class="cert-card__cta">Open Preview &rarr;</span>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" style="--delay: 0.24s" tabindex="0" role="button" data-cert-open="web-cloud" aria-label="View certificate: Web Development and Cloud Integration">
+            <div class="cert-card__preview cert-card__preview--teal">
+              <span class="cert-card__chip">CLOUD</span>
+              <div class="cert-card__glyph" aria-hidden="true">W+C</div>
+              <span class="cert-card__slot">Certificate Slot</span>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Web Development and Cloud Integration</h3>
+              <p class="cert-card__issuer">Issuer: <span class="text-muted">[Add Issuer &amp; Date]</span></p>
+              <span class="cert-card__cta">Open Preview &rarr;</span>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" style="--delay: 0.3s" tabindex="0" role="button" data-cert-open="internship" aria-label="View certificate: Lnlighnx Global Pvt. Ltd. Internship">
+            <div class="cert-card__preview cert-card__preview--mixed">
+              <span class="cert-card__chip">INTERN</span>
+              <div class="cert-card__glyph" aria-hidden="true">LG</div>
+              <span class="cert-card__slot">Certificate Slot</span>
+            </div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Lnlighnx Global Pvt. Ltd. Internship</h3>
+              <p class="cert-card__issuer">Role &amp; Dates: <span class="text-muted">[Editable Placeholder]</span></p>
+              <span class="cert-card__cta">Open Preview &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         INTERACTIVE RESUME SECTION
+         ------------------------------------------------------- -->
+    <section id="resume" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">06</span> // DOSSIER</span>
+          <h2 class="section-title">Interactive <span class="text-gradient">Resume</span></h2>
+          <p class="section-desc">
+            Inspect a live structured preview of my profile or download the local PDF resume file.
+          </p>
+        </div>
+
+        <div class="resume-layout">
+          <!-- Animated Resume Preview Sheet -->
+          <div class="resume-sheet glass-card reveal">
+            <div class="resume-sheet__bar">
+              <div class="resume-sheet__dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-label">assets/resume/Sasi_Vardhan_Resume.pdf</span>
+              <span class="badge badge--cyan">Local PDF</span>
+            </div>
+
+            <div class="resume-sheet__page">
+              <div class="resume-sheet__header">
+                <div>
+                  <h3>BOMMISHETTY SASI VARDHAN</h3>
+                  <p>Aspiring AI Engineer | Full-Stack Developer | B.Tech AI Student</p>
+                </div>
+                <div class="resume-sheet__contact">
+                  <span>Madanapalle, Andhra Pradesh, India</span>
+                  <span>sasivardhan1103@gmail.com</span>
+                  <span>github.com/sasivardhan1103-oss</span>
+                </div>
+              </div>
+
+              <div class="resume-sheet__grid">
+                <div>
+                  <h4>Education</h4>
+                  <p><strong>B.Tech Artificial Intelligence</strong><br />Siddharth Institution of Engineering and Technology<br /><span class="text-muted">2023–2027</span></p>
+                </div>
+                <div>
+                  <h4>Internship</h4>
+                  <p><strong>Lnlighnx Global Pvt. Ltd.</strong><br /><span class="text-muted">[Add role, dates &amp; responsibilities]</span></p>
+                </div>
+                <div>
+                  <h4>Projects</h4>
+                  <ul>
+                    <li>AI Research Assistant</li>
+                    <li>AI Financial Report Analyzer &amp; Insight Generator</li>
+                    <li>Personal Developer Portfolio</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Core Focus</h4>
+                  <p>Python, JavaScript, HTML, CSS, Generative AI, Agentic AI, Django, REST APIs, SQL, Excel, Power BI, Git, GitHub.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resume Actions Panel -->
+          <aside class="resume-panel glass-card reveal" style="--delay: 0.12s">
+            <span class="mono-label">READY TO SHARE</span>
+            <h3 class="resume-panel__title">View or Download PDF</h3>
+            <p class="resume-panel__desc">
+              A ready-to-replace starter PDF is already placed in your project at
+              <code>assets/resume/Sasi_Vardhan_Resume.pdf</code>. Swap it anytime with your latest
+              exported resume using the exact same filename.
+            </p>
+
+            <div class="resume-panel__actions">
+              <a
+                href="assets/resume/Sasi_Vardhan_Resume.pdf"
+                download="Sasi_Vardhan_Resume.pdf"
+                class="btn btn--primary btn--block"
+                data-magnetic
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+
+              <button type="button" class="btn btn--glass btn--block" id="openResumeModalBtn" data-magnetic>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>View Resume</span>
+              </button>
+            </div>
+
+            <div class="resume-panel__note">
+              <strong>File Path:</strong>
+              <code>./assets/resume/Sasi_Vardhan_Resume.pdf</code>
+              <p>Keep the filename identical to update both buttons automatically with zero code edits.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         CONTACT SECTION
+         ------------------------------------------------------- -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="section-tag__index">07</span> // TRANSMIT</span>
+          <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+          <p class="section-desc">
+            Interested in collaborating on AI projects, discussing internships, or saying hello?
+            Reach out directly via email, LinkedIn, GitHub, or the validated message form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Channels -->
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <span class="contact-card__label">Email</span>
+              <a href="mailto:sasivardhan1103@gmail.com" class="contact-card__value">
+                sasivardhan1103@gmail.com
+              </a>
+              <button type="button" class="btn btn--sm btn--glass contact-card__copy" id="copyEmailBtn" data-email="sasivardhan1103@gmail.com">
+                Copy Email
+              </button>
+            </div>
+
+            <a href="https://www.linkedin.com/in/sasivardhan1103" target="_blank" rel="noopener noreferrer" class="contact-card glass-card contact-card--link">
+              <span class="contact-card__icon contact-card__icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-card__label">LinkedIn</span>
+                <span class="contact-card__value">linkedin.com/in/sasivardhan1103</span>
+              </div>
+              <span class="contact-card__arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://github.com/sasivardhan1103-oss" target="_blank" rel="noopener noreferrer" class="contact-card glass-card contact-card--link">
+              <span class="contact-card__icon contact-card__icon--purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+              </span>
+              <div>
+                <span class="contact-card__label">GitHub</span>
+                <span class="contact-card__value">github.com/sasivardhan1103-oss</span>
+              </div>
+              <span class="contact-card__arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="contact-card glass-card">
+              <span class="contact-card__label">Location</span>
+              <span class="contact-card__value">Madanapalle, Andhra Pradesh, India</span>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form (No Fake Success!) -->
+          <form class="contact-form glass-card reveal" style="--delay: 0.12s" id="contactForm" novalidate>
+            <div class="contact-form__head">
+              <h3>Send a Message</h3>
+              <span class="badge badge--amber" id="formModeBadge">Client-Side Validation</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName">Your Name</label>
+                <input id="contactName" name="name" type="text" placeholder="Jane Doe" autocomplete="name" required />
+                <span class="form-error" id="errorName" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contactEmail">Email Address</label>
+                <input id="contactEmail" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required />
+                <span class="form-error" id="errorEmail" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactSubject">Subject</label>
+              <input id="contactSubject" name="subject" type="text" placeholder="Internship Opportunity / AI Collaboration" required />
+              <span class="form-error" id="errorSubject" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about the opportunity, project, or question..." required></textarea>
+              <span class="form-error" id="errorMessage" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block" id="contactSubmitBtn" data-magnetic>
+              <span>Validate &amp; Send Message</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+
+            <p class="form-disclaimer">
+              Static site note: This form does not fake submissions. To receive messages directly,
+              connect a Formspree or Web3Forms endpoint in <code>CONTACT_CONFIG.formEndpoint</code> inside
+              <code>script.js</code> — or use the pre-filled email app launcher shown after validation.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__mark-core">SV</span>
+        </span>
+        <div>
+          <p class="footer__name">Bommishetty Sasi Vardhan</p>
+          <p class="footer__sub">Aspiring AI Engineer &bull; Full-Stack Developer &bull; B.Tech AI &rsquo;27</p>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear">2026</span> Sasi Vardhan. Designed &amp; built with HTML5, CSS3, Vanilla JS &amp; Three.js.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT DETAILS MODAL
+       ========================================================= -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog glass-card">
+      <button class="icon-btn modal__close" type="button" data-modal-close aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal__media">
+        <img id="projectModalImg" src="" alt="" />
+      </div>
+      <div class="modal__content">
+        <span class="section-tag" id="projectModalTag">PROJECT</span>
+        <h3 class="modal__title" id="projectModalTitle"></h3>
+        <p class="modal__desc" id="projectModalDesc"></p>
+        <div class="modal__section">
+          <h4>Highlights &amp; Architecture</h4>
+          <ul id="projectModalHighlights"></ul>
+        </div>
+        <div class="modal__section">
+          <h4>Technology Stack</h4>
+          <div class="project-card__tags" id="projectModalTags"></div>
+        </div>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--primary" id="projectModalGithub">GitHub Repository</button>
+          <button type="button" class="btn btn--glass" id="projectModalDemo">Live Demo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CERTIFICATE VIEWER MODAL
+       ========================================================= -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--cert glass-card">
+      <button class="icon-btn modal__close" type="button" data-modal-close aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal__content">
+        <span class="section-tag" id="certModalTag">CERTIFICATE PREVIEW</span>
+        <h3 class="modal__title" id="certModalTitle"></h3>
+        <p class="modal__desc" id="certModalMeta"></p>
+        <div class="cert-viewer" id="certViewerContainer"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       RESUME PDF VIEWER MODAL
+       ========================================================= -->
+  <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog modal__dialog--resume glass-card">
+      <button class="icon-btn modal__close" type="button" data-modal-close aria-label="Close resume viewer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="resume-modal__header">
+        <div>
+          <span class="section-tag">RESUME PDF</span>
+          <h3 class="modal__title" id="resumeModalTitle">Bommishetty Sasi Vardhan — Resume</h3>
+        </div>
+        <div class="resume-modal__btns">
+          <a href="assets/resume/Sasi_Vardhan_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--glass">Open in New Tab</a>
+          <a href="assets/resume/Sasi_Vardhan_Resume.pdf" download="Sasi_Vardhan_Resume.pdf" class="btn btn--sm btn--primary">Download PDF</a>
+        </div>
+      </div>
+      <div class="resume-modal__frame">
+        <iframe
+          src="assets/resume/Sasi_Vardhan_Resume.pdf"
+          title="Bommishetty Sasi Vardhan Resume PDF"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Optional Lightweight Libraries (gracefully degraded if blocked/offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
