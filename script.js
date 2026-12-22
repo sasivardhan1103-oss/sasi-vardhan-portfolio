@@ -71,12 +71,32 @@ const PROJECTS_DATA = {
 
 const CERTIFICATES_DATA = {
   'nptel-genai': {
-    tag: 'CERTIFICATE // NPTEL',
-    title: 'NPTEL Fundamentals of Generative AI',
-    meta: 'Issuer: NPTEL • Date: [Editable Placeholder — Add Completion Date]',
-    // Place your PDF or image in assets/certificates/ and set path below (e.g. 'assets/certificates/nptel-genai.pdf'):
-    filePath: '',
-    suggestedFilename: 'assets/certificates/nptel-genai.pdf (or .jpg / .png)',
+    tag: 'CERTIFICATE // NPTEL ELITE',
+    title: 'Fundamentals of Generative AI and Large Language Models: Theory and Practice',
+    meta: 'Issuer: NPTEL / IISc Bangalore (SWAYAM, MoE Govt. of India) • Jul–Oct 2026 (12 weeks, 4 Credits) • Score: 63% (Assignments: 25/25, Exam: 37.5/75) • Roll No: NPTEL26CS95S580708021',
+    filePath: 'assets/certificates/nptel-genai-llms.pdf',
+    suggestedFilename: 'assets/certificates/nptel-genai-llms.pdf',
+  },
+  'nptel-iot': {
+    tag: 'CERTIFICATE // NPTEL ELITE',
+    title: 'Introduction to Industry 4.0 and Industrial Internet of Things',
+    meta: 'Issuer: NPTEL / IIT Kharagpur (SWAYAM, MoE Govt. of India) • Jan–Apr 2026 (12 weeks, 4 Credits) • Score: 75% (Assignments: 23.69/25, Exam: 51/75) • Roll No: NPTEL26CS38S1150900491',
+    filePath: 'assets/certificates/nptel-iot-4.pdf',
+    suggestedFilename: 'assets/certificates/nptel-iot-4.pdf',
+  },
+  'web-cloud': {
+    tag: 'INTERNSHIP // SKILLDZIRE & APSCHE',
+    title: 'Web Development & Cloud Integration (Short-Term Internship)',
+    meta: 'Issuer: SkillDzire in collaboration with APSCHE • Period: 22-04-2026 to 22-06-2026 • Issued On: 22-06-2026 • Certificate ID: 1ldr7mhiv1',
+    filePath: 'assets/certificates/web-dev-cloud-skilldzire.jpg',
+    suggestedFilename: 'assets/certificates/web-dev-cloud-skilldzire.jpg',
+  },
+  'advanced-ai-prompting': {
+    tag: 'COURSE // ORION GRID & SIET',
+    title: 'Three-Day Skill Advanced Course on "Advanced AI Prompting"',
+    meta: 'Conducted by Orion Grid, Bengaluru in association with Siddharth Institute of Engineering & Technology (Dept. of CSE - AI) & AIC-PECF • July 15–17, 2026 • Roll No: 23F61A3136',
+    filePath: 'assets/certificates/advanced-ai-prompting.jpg',
+    suggestedFilename: 'assets/certificates/advanced-ai-prompting.jpg',
   },
   'python-cert': {
     tag: 'CERTIFICATE // PROGRAMMING',
@@ -84,20 +104,6 @@ const CERTIFICATES_DATA = {
     meta: 'Issuer: [Editable Placeholder — Add Issuer] • Date: [Add Date]',
     filePath: '',
     suggestedFilename: 'assets/certificates/python-certificate.pdf (or .jpg / .png)',
-  },
-  'nptel-iot': {
-    tag: 'CERTIFICATE // NPTEL',
-    title: 'NPTEL Internet of Things 4.0',
-    meta: 'Issuer: NPTEL • Date: [Editable Placeholder — Add Completion Date]',
-    filePath: '',
-    suggestedFilename: 'assets/certificates/nptel-iot.pdf (or .jpg / .png)',
-  },
-  'web-cloud': {
-    tag: 'CERTIFICATE // WEB & CLOUD',
-    title: 'Web Development and Cloud Integration',
-    meta: 'Issuer: [Editable Placeholder — Add Issuer] • Date: [Add Date]',
-    filePath: '',
-    suggestedFilename: 'assets/certificates/web-cloud.pdf (or .jpg / .png)',
   },
   internship: {
     tag: 'INTERNSHIP // EXPERIENCE',
@@ -854,6 +860,7 @@ function initModals() {
     viewer.innerHTML = '';
 
     if (cert.filePath) {
+      viewer.classList.add('cert-viewer--filled');
       if (/\.pdf$/i.test(cert.filePath)) {
         const iframe = document.createElement('iframe');
         iframe.src = cert.filePath;
@@ -865,7 +872,27 @@ function initModals() {
         img.alt = `${cert.title} certificate image`;
         viewer.appendChild(img);
       }
+
+      const actions = document.createElement('div');
+      actions.className = 'cert-viewer__actions';
+
+      const openLink = document.createElement('a');
+      openLink.href = cert.filePath;
+      openLink.target = '_blank';
+      openLink.rel = 'noopener noreferrer';
+      openLink.className = 'btn btn--sm btn--glass';
+      openLink.textContent = 'Open in New Tab';
+
+      const dlLink = document.createElement('a');
+      dlLink.href = cert.filePath;
+      dlLink.download = cert.filePath.split('/').pop() || 'certificate';
+      dlLink.className = 'btn btn--sm btn--primary';
+      dlLink.textContent = 'Download Certificate';
+
+      actions.append(openLink, dlLink);
+      viewer.appendChild(actions);
     } else {
+      viewer.classList.remove('cert-viewer--filled');
       const badge = document.createElement('span');
       badge.className = 'cert-viewer__badge';
       badge.textContent = 'Editable Certificate Placeholder';

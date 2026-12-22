@@ -1,8 +1,11 @@
-Place your real certificate files (PDF, JPG, or PNG) in this folder, then update the matching `filePath` inside `CERTIFICATES_DATA` in `script.js`.
+Added Certificates:
+- nptel-genai-llms.pdf (NPTEL / IISc Bangalore — Elite, 63%, Jul-Oct 2026)
+- nptel-iot-4.pdf (NPTEL / IIT Kharagpur — Elite, 75%, Jan-Apr 2026)
+- web-dev-cloud-skilldzire.jpg (SkillDzire & APSCHE Internship, 22 Apr - 22 Jun 2026)
+- advanced-ai-prompting.jpg (Orion Grid, Bengaluru & SIET, Jul 15-17, 2026)
 
-Suggested filenames:
-- nptel-genai.pdf (or .jpg / .png)
+Remaining placeholder slots:
 - python-certificate.pdf (or .jpg / .png)
-- nptel-iot.pdf (or .jpg / .png)
-- web-cloud.pdf (or .jpg / .png)
 - lnlighnx-internship.pdf (or .jpg / .png)
+
+To attach a remaining certificate, place the file in this folder and set `filePath` inside `CERTIFICATES_DATA` in `script.js`.
